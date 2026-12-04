@@ -1,4 +1,6 @@
-# VESTA 3.5.8 简体中文补丁
+# VESTA 汉化补丁（3.5.8 · Windows x64）
+
+This Simplified Chinese localization patch translates 608 interface strings in VESTA 3.5.8, a crystal structure visualization program for crystallography and materials science.
 
 适用于晶体结构可视化软件 VESTA 的 **Windows x64 官方稳定版 3.5.8**。补丁包含 608 条界面译文，覆盖六个主菜单、模型显示侧栏，以及晶胞、原子、化学键、多面体、等值面和截面等常用界面。部分专业输出、错误提示和帮助文档仍为英文。
 
